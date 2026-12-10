@@ -166,7 +166,7 @@
       try {
         const { user } = await KP.api('/auth/register', { method: 'POST', body: { name, email, password, confirm, agree: true } });
         KP.user = user;
-        KP.toast(`Selamat datang di KilatPay, ${user.name.split(' ')[0]}!`, 'success');
+        KP.toast(`Selamat datang di Arz PPOB, ${user.name.split(' ')[0]}!`, 'success');
         setTimeout(() => (window.location.href = '/dashboard'), 500);
       } catch (err) {
         applyServerErrors(form, err);
