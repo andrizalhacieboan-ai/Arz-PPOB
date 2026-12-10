@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda · KilatPay</title>
+  <meta name="theme-color" content="#071437">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body data-page="dashboard">
+  <div class="app">
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <p class="hero-date" id="hero-date">—</p>
+          <p class="hero-hi"><span id="hero-greet">Selamat datang</span>,</p>
+          <h1 class="hero-name" id="hero-name">…</h1>
+        </div>
+        <div class="hero-actions">
+          <button class="iconbtn" id="btn-notif" aria-label="Notifikasi"><span class="ic" data-ic="bell"></span><span class="dot"></span></button>
+          <button class="avatar" id="btn-avatar" aria-label="Akun">…</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="balance-card">
+      <div class="bc-top">
+        <span class="bc-chip"><i></i>KILATPAY</span>
+        <span class="bc-poin"><span class="ic" data-ic="star"></span><b class="num" id="poin">—</b>&nbsp;poin</span>
+      </div>
+      <p class="bc-label">Saldo aktif</p>
+      <p class="bc-amount num" id="saldo">…</p>
+      <div class="bc-actions">
+        <button class="btn-mini btn-mini-accent" data-go="/deposit"><span class="ic" data-ic="plus"></span>Isi Saldo</button>
+        <button class="btn-mini" data-go="/history"><span class="ic" data-ic="history"></span>Riwayat</button>
+        <button class="btn-mini" data-go="/profile"><span class="ic" data-ic="user"></span>Akun</button>
+      </div>
+    </div>
+
+    <main class="content">
+      <section class="section">
+        <div class="sec-head"><h2>Bayar cepat</h2></div>
+        <div class="quickrow" id="quickrow"></div>
+      </section>
+
+      <section class="section">
+        <div class="sec-head"><h2>Layanan prabayar</h2><button class="link" id="more-products">Lihat semua</button></div>
+        <div class="tiles" id="tiles"></div>
+      </section>
+
+      <section class="section">
+        <div class="sec-head"><h2>Tagihan &amp; pascabayar</h2><button class="link" id="more-bills">Lihat semua</button></div>
+        <div class="tiles" id="tiles-bills"></div>
+      </section>
+
+      <section class="section">
+        <div class="sec-head"><h2>Promo Kilat</h2></div>
+        <div class="promos">
+          <div class="promo-card orange">
+            <span class="tag">JUMAT KILAT</span>
+            <h3>Cashback 5% tiap Jumat</h3>
+            <p>Untuk pulsa, data, dan token listrik. Maks. Rp 10.000.</p>
+            <span class="go">Tukar di transaksi <span class="ic" data-ic="chevronRight"></span></span>
+            <span class="bigbolt ic" data-ic="bolt"></span>
+          </div>
+          <div class="promo-card blue">
+            <span class="tag">PENGGUNA BARU</span>
+            <h3>Diskon admin Rp 2.500</h3>
+            <p>Bayar tagihan pertama kamu lebih hemat berapa pun jumlahnya.</p>
+            <span class="go">Berlaku otomatis <span class="ic" data-ic="chevronRight"></span></span>
+            <span class="bigbolt ic" data-ic="star"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="sec-head"><h2>Info terbaru</h2></div>
+        <div class="news" id="news">
+          <div class="sk" style="height:72px"></div>
+        </div>
+      </section>
+
+      <p class="foot">KilatPay v2.0 · PT Kilat Digital Nusantara · support@kilatpay.id</p>
+    </main>
+
+    <nav class="dock" id="dock"></nav>
+  </div>
+
+  <script src="/js/icons.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
