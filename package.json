@@ -1,0 +1,17 @@
+{
+  "name": "kilatpay",
+  "version": "1.1.0",
+  "description": "KilatPay — aplikasi PPOB & top-up (pulsa, paket data, token listrik, e-money, tagihan pascabayar) dengan tema biru, orange, hitam, putih.",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "node --watch api/index.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
