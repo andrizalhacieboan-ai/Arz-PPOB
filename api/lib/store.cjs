@@ -23,8 +23,11 @@ function refNo(prefix) {
 // Database demo: akun demo bernilai realistis agar halaman riwayat/deposit tidak kosong.
 function seedDatabase() {
   const now = Date.now();
-  const demoId = id('usr');
-  const pw = hashPassword('Kilat#2026');
+  // ID akun demo HARUS tetap (deterministik): setiap instance serverless men-seed
+  // data yang sama, sehingga token sesi (uid) tetap valid di instance mana pun
+  // yang melayani request. Jangan ganti dengan id() acak.
+  const demoId = 'usr_demo001';
+  const pw = hashPassword('Arzppob#2026');
   const demo = {
     id: demoId,
     name: 'Rizky Pratama',
