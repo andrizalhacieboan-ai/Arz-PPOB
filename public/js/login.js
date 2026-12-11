@@ -45,8 +45,8 @@
     const btn = document.getElementById('btn-login');
 
     document.getElementById('btn-fill-demo').addEventListener('click', () => {
-      document.getElementById('l-email').value = 'demo@kilatpay.id';
-      document.getElementById('l-password').value = 'Kilat#2026';
+      document.getElementById('l-email').value = 'usr_demo001';
+      document.getElementById('l-password').value = 'Arzppob#2026';
       KP.toast('Isian akun demo dimasukkan. Tekan Masuk.', 'info');
     });
 
