@@ -31,7 +31,7 @@ function seedDatabase() {
   const demo = {
     id: demoId,
     name: 'Rizky Pratama',
-    email: 'demo@kilatpay.id',
+    email: 'demo@arzppobkilatpay.id',
     phone: '081290001122',
     address: 'Jl. Cendana No. 15, Kel. Sukamaju, Kec. Cibinong, Kab. Bogor, Jawa Barat 16911',
     birthdate: '1998-04-17',
