@@ -11,6 +11,9 @@ loadEnv(path.join(__dirname));
 
 const app = express();
 app.disable('x-powered-by');
+// Vercel menghentikan TLS di edge; ikuti X-Forwarded-Proto agar req.secure
+// benar dan cookie sesi dapat ditandai Secure saat NODE_ENV=production.
+app.set('trust proxy', 1);
 app.use(express.json({ limit: '1mb' }));
 
 // Cookie parser mini + pemasangan sesi dari cookie bertanda tangan.
@@ -81,8 +84,8 @@ function start() {
   const port = Number(process.env.PORT || 3000);
   store.load();
   app.listen(port, () => {
-    console.log(`⚡ KilatPay berjalan di http://localhost:${port}`);
-    console.log(`   Akun demo: demo@kilatpay.id / Kilat#2026`);
+    console.log(`⚡ Arzppob berjalan di http://localhost:${port}`);
+    console.log(`   connect`);
   });
 }
 
