@@ -18,7 +18,9 @@ function cookieOptions(req, maxAgeMs) {
 }
 
 function issue(req, res, user) {
-  const ttlH = Number(process.env.SESSION_TTL_HOURS || 168);
+  // TTL dalam jam. Nilai env yang tidak valid/absent selalu jatuh ke 168
+  // (mencegah exp = NaN yang membuat sesi mati seketika).
+  const ttlH = Number(process.env.SESSION_TTL_HOURS) > 0 ? Number(process.env.SESSION_TTL_HOURS) : 168;
   const token = A.signSession({ uid: user.id, iat: Date.now(), exp: Date.now() + ttlH * 36e5 }, process.env.SESSION_SECRET || 'kilatpay-dev-secret');
   res.cookie(COOKIE, token, cookieOptions(req, ttlH * 36e5));
 }
